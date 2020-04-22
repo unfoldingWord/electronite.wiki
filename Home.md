@@ -87,3 +87,6 @@ If you encounter errors while fetching the source code (this includes chromium) 
 #### Disable your VPN
 This problem has only been seen on some Linux systems.
 It is necessary to disable any active VPNs on the computer in order to successfully download the source code. If you do not, you may get errors about not being able to reach one of the source code servers. If this occurs, delete the affected cached repository if any and try again after turning off your VPN.
+
+#### Reset depot_tools repo
+On windows you may get an error about `Your local changes to the following files would be overwritten by checkout`. And will report `Failed to update depot_tools`. You'll need to go to wherever you installed depot_tools and perform a `git reset HEAD --hard` to clear out the changes.
