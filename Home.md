@@ -15,7 +15,8 @@ After running the above commands you will have a release distributable of electr
 
 The official build instructions are at [/docs/development/build-instructions-gn.md](https://github.com/unfoldingWord-dev/electronite/blob/graphite/docs/development/build-instructions-gn.md). Be sure to look specifically at the [Platform prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#platform-prerequisites) and the [GN prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#gn-prerequisites).
 
-After you have installed all of the dependencies and configured any environment variables (see links above) you are ready to begin building electronite. There is currently no script to automate the windows build, so the following commands must be executed manually in the windows command prompt.
+After you have installed all of the dependencies and configured any environment variables (see links above) you are ready to begin building electronite.
+We are creating a script for windows as well. You can test it here https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
 
 > Unless otherwise noted, the following commands can be executed as is.
 
