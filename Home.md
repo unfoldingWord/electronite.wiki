@@ -5,6 +5,7 @@ Welcome to the electronite wiki!
 
 The official build instructions are at [/docs/development/build-instructions-gn.md](https://github.com/unfoldingWord-dev/electronite/blob/graphite/docs/development/build-instructions-gn.md). Be sure to look specifically at the [Platform prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#platform-prerequisites) and the [GN prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#gn-prerequisites).
 
+### Linux / macOS
 A script has been developed to make building electron a little more convenient. You can download it at https://gist.github.com/neutrinog/a1d8bd217b97084475dee4e089b852b3. To use it simply run the following commands in sequence.
 
 1. `electron-tools.sh get https://github.com/unfoldingWord-dev/electronite@graphite` (uses our patched electronite code)
@@ -15,4 +16,16 @@ After running the above commands you will have a release distributable of electr
 
 ### Windows
 
-We have currently been unable to successfully build electron (and consequently electronite) on Windows. This might be due to a missing prerequisite or the wrong version of a prerequisite. Once we have found the successful build path this page should be updated with *detailed* steps to reproduce the proper environment.
+> TODO
+
+### Caveats
+
+#### Delete `electron-gn`
+To avoid errors when re-building, it is best to delete the `electron-gn` folder that is created as part of the build process. This is especially true when electronite has been updated and you will build the new version.
+
+#### Delete cached repository
+If you encounter errors while fetching the source code (this includes chromium) you may need to delete one of the cached repositories, or a lock file. Look through the console output to identify the repository that was being fetched when the download failed. Delete the identified repository from your `.git_cache` and also delete any `.lock` files. Re-run the download and it should succeed.
+
+#### Disable your VPN
+This problem has only been seen on some Linux systems.
+It is necessary to disable any active VPNs on the computer in order to successfully download the source code. If you do not, you may get errors about not being able to reach one of the source code servers. If this occurs, delete the affected cached repository if any and try again after turning off your VPN.
