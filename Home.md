@@ -15,7 +15,7 @@ After running the above commands you will have a release distributable of electr
 
 ## Windows
 
-Windows has a different script to aid in buildign electronite https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
+Windows has a different script to aid in building electronite https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
 
 Fetch source code.
 This accepts a branch or tag name that exists on https://github.com/unfoldingWord-dev/electronite.
