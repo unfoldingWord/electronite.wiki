@@ -1,5 +1,7 @@
 Welcome to the electronite wiki!
 
+Before using these scripts you must install the [prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md). Just read the "Platform prerequisites" and "GN prerequisites" sections.
+
 > Note: When building electronite you will need to download about 16 gb of source code.
 
 ## Linux / macOS
@@ -14,10 +16,6 @@ After running the above commands you will have a release distributable of electr
 ## Windows
 
 Windows has a different script to aid in buildign electronite https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
-
-First install your dependencies. See https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#platform-prerequisites and https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#gn-prerequisites
-
-Now you are ready to begin.
 
 Fetch source code.
 This accepts a branch or tag name that exists on https://github.com/unfoldingWord-dev/electronite.
