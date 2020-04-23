@@ -13,68 +13,27 @@ After running the above commands you will have a release distributable of electr
 
 ## Windows
 
-The official build instructions are at [/docs/development/build-instructions-gn.md](https://github.com/unfoldingWord-dev/electronite/blob/graphite/docs/development/build-instructions-gn.md). Be sure to look specifically at the [Platform prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#platform-prerequisites) and the [GN prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#gn-prerequisites).
+Windows has a different script to aid in buildign electronite https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
 
-After you have installed all of the dependencies and configured any environment variables (see links above) you are ready to begin building electronite.
-We are creating a script for windows as well. You can test it here https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
+First install your dependencies. See https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#platform-prerequisites and https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md#gn-prerequisites
 
-> Unless otherwise noted, the following commands can be executed as is.
+Now you are ready to begin.
 
-### Fetch Code
-Create working directory
-```cmd
-mkdir electron-gn
-cd electron-gn
+Fetch source code.
+This accepts a branch or tag name that exists on https://github.com/unfoldingWord-dev/electronite.
+This is the version of electronite that will be used.
+```
+electronite-tools.bat GET v7.2.1-graphite
 ```
 
-Select the electronite source
-```cmd
-gclient config --name "src/electron" --unmanaged https://github.com/unfoldingWord-dev/electronite
+Build electronite
+```
+electronite-tools.bat BUILD
 ```
 
-Sync *just* electronite
-```cmd
-gclient sync --with_branch_heads --with_tags --nohooks --noprehooks
+Create distributable
 ```
-
-Checkout the appropriate version of electronite.
-> NOTE: change `v6.0.7-graphite` to the tag you want to build.
-```cmd
-cd src\electron
-git checkout v6.0.7-graphite
-cd ..\..
-```
-
-Checkout modules and run hooks to install electron patches
-```cmd
-gclient sync --with_branch_heads --with_tags
-```
-
-### Build Release
-
-Configure release variant.
-> NOTE: change the path in `cc_wrapper` to the absolute path on your system.
-```cmd
-cd src
-set CHROMIUM_BUILDTOOLS_PATH=%cd%\buildtools
-gn gen out/Release --args="import(\"//electron/build/args/release.gn\") cc_wrapper=\"C:\Users\sandbox\Documents\electronite\electron-gn\src\electron\external_binaries\sccache\""
-```
-
-Build
-```cmd
-ninja -C out/Release electron
-```
-
-### Create Distributable
-
-Remove debugging and symbol information
-```cmd
-electron\script\strip-binaries.py -d out\Release
-```
-
-Release
-```cmd
-ninja -C out\Release electron:electron_dist_zip
+electronite-tools.bat RELEASE
 ```
 
 ## Caveats
