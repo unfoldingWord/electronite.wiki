@@ -2,7 +2,7 @@ Welcome to the electronite wiki!
 
 Before using these scripts you must install the [prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md). Just read the "Platform prerequisites" and "GN prerequisites" sections.
 
-Also, you'll want to build code from a properly tagged release because the [electronite-cli](https://github.com/unfoldingWord-dev/electronite-cli) and other tooling expects a specific naming convention.
+Also, you'll want to build code from a properly tagged release because [other tooling](https://github.com/topics/electronite) expects a specific naming convention.
 When tagging a new release of electronite use the same naming convention as electron with the addition of a `-graphite` suffix. For example if electron has a `v7.2.3` release, electronite will have a corresponding `v7.2.3-graphite` release.
 
 > Note: When building electronite you will need to download about 16 gb of source code.
