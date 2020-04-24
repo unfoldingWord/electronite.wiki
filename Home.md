@@ -2,6 +2,9 @@ Welcome to the electronite wiki!
 
 Before using these scripts you must install the [prerequisites](https://github.com/electron/electron/blob/master/docs/development/build-instructions-gn.md). Just read the "Platform prerequisites" and "GN prerequisites" sections.
 
+Also, you'll want to build code from a properly tagged release because the [electronite-cli](https://github.com/unfoldingWord-dev/electronite-cli) and other tooling expects a specific naming convention.
+When tagging a new release of electronite use the same naming convention as electron with the addition of a `-graphite` suffix. For example if electron has a `v7.2.3` release, electronite will have a corresponding `v7.2.3-graphite` release.
+
 > Note: When building electronite you will need to download about 16 gb of source code.
 
 Below are some scripts to help you compile electronite. Copy the correct script for your platform and make it executable.
@@ -15,7 +18,13 @@ Running the scripts without arguments will display the following commands which 
 2. `build` compiles electronite
 3. `release` creates the distributable.
 
-After running the above commands you will have a zipped file at `./electron-gn/src/out/Release/dist.zip`. You can rename this file and  upload it as an artifact to the proper release on Github.
+After running the above commands you will have a zipped file at `./electron-gn/src/out/Release/dist.zip`. You can rename this file and  upload it as an artifact to the proper release on Github. Here's the naming convention:
+
+* `electronite-<version>-win32-x64.zip`
+* `electronite-<version>-linux-x64.zip`
+* `electronite-<version>-darwin-x64.zip`
+
+Where `<version>` is the tagged release without the `-graphite` suffix. e.g. `electronite-v7.2.3-linux-x64.zip`
 
 ## Caveats
 
