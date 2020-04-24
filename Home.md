@@ -4,35 +4,18 @@ Before using these scripts you must install the [prerequisites](https://github.c
 
 > Note: When building electronite you will need to download about 16 gb of source code.
 
-## Linux / macOS
-A script has been developed to make building electron a little more convenient. You can download it at https://gist.github.com/neutrinog/a1d8bd217b97084475dee4e089b852b3. To use it simply run the following commands in sequence.
+Below are some scripts to help you compile electronite. Copy the correct script for your platform and make it executable.
 
-1. `electron-tools.sh get https://github.com/unfoldingWord-dev/electronite@graphite` (uses our patched electronite code)
-2. `electron-tools.sh build`
-3. `electron-tools.sh dist`
+* [Linux / macOS](https://gist.github.com/neutrinog/a1d8bd217b97084475dee4e089b852b3)
+* [Windows](https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d)
 
-After running the above commands you will have a release distributable of electronite at `./electron-gn/src/out/Release/dist.zip`
+Running the scripts without arguments will display the following commands which you will generally want to execute in order:
 
-## Windows
+1. `get <ref>` fetches all of the code. Where `<ref>` is a branch or tag.
+2. `build` compiles electronite
+3. `release` creates the distributable.
 
-Windows has a different script to aid in building electronite https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d.
-
-Fetch source code.
-This accepts a branch or tag name that exists on https://github.com/unfoldingWord-dev/electronite.
-This is the version of electronite that will be used.
-```
-electronite-tools.bat GET v7.2.1-graphite
-```
-
-Build electronite
-```
-electronite-tools.bat BUILD
-```
-
-Create distributable
-```
-electronite-tools.bat RELEASE
-```
+After running the above commands you will have a zipped file at `./electron-gn/src/out/Release/dist.zip`. You can rename this file and  upload it as an artifact to the proper release on Github.
 
 ## Caveats
 
