@@ -22,12 +22,11 @@ The graphite patch code is currently located in three files:
 ## Electron
 
 Updating electron is pretty straight forward.
-1. Get the version of electron that you want to update to, e.g. pull upstream into the master branch.
-2. Create a new graphite branch from the most recent one while using the proper naming convention.
-3. Merge the new electron code into your new graphite branch and resolve merge conflicts if any exist. At this step you need to make sure that the graphite patches remain intact.
-4. Build and test your electronite branch.
-5. If everything is working properly, push up the code, tag it, and create a new release with the compiled binaries.
-
+1. Get the version of electron that you want to update to, e.g. `git checkout upstream v12.0.5`.
+2. Create a new branch from the `graphite` branch, e.g. `update-electron`.
+3. Merge the new electron code into your `update-electron` branch and resolve merge conflicts if any exist. At this step you need to make sure that the graphite patch remains intact.
+4. Build and test your `update-electron` branch (see below).
+5. If everything is working properly, merge `update-electron` branch into the `graphite` branch, tag it using the proper naming convention, and create a new release with the compiled binaries attached to it.
 
 
 # Building
