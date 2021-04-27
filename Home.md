@@ -13,8 +13,11 @@ For example, this updates graphite from [1.3.13](https://github.com/silnrsi/grap
 ```
 
 If there are larger changes to the graphite API you may need to do some patching in the Electron code.
+The graphite patch code is currently located in three files:
 
-> TODO: give instructions on how to update the patches.
+* `./DEPS`
+* `./patches/chromium/.patches`
+* `./patches/chromium/add_graphite.patch`
 
 ## Electron
 
