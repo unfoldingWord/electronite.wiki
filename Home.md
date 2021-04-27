@@ -40,8 +40,8 @@ When tagging a new release of electronite use the same naming convention as elec
 
 Below are some scripts to help you compile electronite. Copy the correct script for your platform and make it executable.
 
-* [electronite-tools.sh for Linux / macOS](https://gist.github.com/neutrinog/95a95297310dd7e4c0b87a9093f999d8)
-* [electronite-tools.bat for Windows](https://gist.github.com/neutrinog/9e5b4fdd0f80d764e737d066e8cb224d)
+* [electronite-tools.sh for Linux / macOS](https://gist.github.com/da1nerd/95a95297310dd7e4c0b87a9093f999d8)
+* [electronite-tools.bat for Windows](https://gist.github.com/da1nerd/9e5b4fdd0f80d764e737d066e8cb224d)
 
 Running the scripts without arguments will display the following commands which you will generally want to execute in order:
 
