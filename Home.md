@@ -26,7 +26,7 @@ Updating electron is pretty straight forward.
 2. Create a new branch from the `graphite` branch, e.g. `update-electron`.
 3. Merge the new electron code into your `update-electron` branch and resolve merge conflicts if any exist. At this step you need to make sure that the graphite patch remains intact.
 4. Build and test your `update-electron` branch (see below).
-5. If everything is working properly, merge `update-electron` branch into the `graphite` branch, tag it using the proper naming convention, and create a new release with the compiled binaries attached to it.
+5. If everything is working properly, merge `update-electron` branch into the `graphite` branch, tag it using the proper naming convention, delete your `update-electron` branch, and create a new release based on your new tag with the compiled binaries attached to it.
 
 
 # Building
