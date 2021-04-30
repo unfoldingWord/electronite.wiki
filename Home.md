@@ -56,6 +56,9 @@ After running the above commands you will have a zipped file at `./electron-gn/s
 * `electronite-<version>-linux-x64.zip`
 * `electronite-<version>-darwin-x64.zip`
 
+> You must compile Electronite on a Linux, Windows, and macOS machine in order to generate the three distributables above.
+>  Cross compilation is not possible.
+
 Where `<version>` is the tagged release without the `-graphite` suffix. e.g. `electronite-v7.2.3-linux-x64.zip`
 
 ## Troubleshooting
