@@ -28,7 +28,7 @@ Updating electron is pretty straight forward.
 3. Apply the [[Graphite Patch]] `git am add-graphite-to-electron.patch` (you might need to manually apply it if there are conflicting changes from upstream).
 4. Build and test the electronite branch (see below).
 5. If everything is working properly, push the branch and tag the release using the proper naming convention, and create a new release based on your new tag with the compiled binaries attached to it.
-6. Upload a patched version of `electron.d.ts` to the release as well for easy reference. See https://github.com/unfoldingWord-dev/electronite-cli/blob/master/README.md for details.
+6. Upload a patched version of `electron.d.ts` to the release as well for easy reference. See https://github.com/unfoldingWord-dev/electronite-cli/blob/master/README.md#development for details.
 
 # Building
 
