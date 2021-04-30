@@ -1,5 +1,7 @@
 Welcome to the electronite wiki!
 
+Electronite is a version of Electron that is patched to support rendering [graphite](https://github.com/silnrsi/graphite) enabled fonts.
+
 # Updating
 
 ## Graphite
@@ -69,3 +71,7 @@ It is necessary to disable any active VPNs on the computer in order to successfu
 ## Help!
 
 Check out this [Electronite playlist](https://www.youtube.com/playlist?list=PLf7IRQ2kP73kmC8y8gLQoHs4I26LzrRrq) on YouTube if you need some help using the scripts.
+
+# Testing
+
+Once you have a compiled electronite binary you can test it by loading this page in it https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_fontdemo.
