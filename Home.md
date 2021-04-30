@@ -56,7 +56,7 @@ After running the above commands you will have a zipped file at `./electron-gn/s
 
 Where `<version>` is the tagged release without the `-graphite` suffix. e.g. `electronite-v7.2.3-linux-x64.zip`
 
-## Caveats
+## Troubleshooting
 
 #### Delete cached repository
 If you encounter errors while fetching the source code (this includes chromium) you may need to delete one of the cached repositories, or a lock file. Look through the console output to identify the repository that was being fetched when the download failed. Delete the identified repository from your `.git_cache` and also delete any `.lock` files. Re-run the download and it should succeed.
