@@ -80,3 +80,22 @@ Once you have a compiled electronite binary you can test it by visiting this pag
 * Open the developer console in the running electronite instance.
 * execute `window.location="the test url above"`
 * Ensure all the tests pass by visually inspecting the rendered fonts and comparing against the image samples on the site.
+
+## Troubleshooting
+
+Some font elements need to be enabled via css flags, and these flags are specific to each browser.
+On the test page mentioned above, the padauk font uses a Mozilla specific css flag, but since electronite is based on chromium those don't work. Therefore, it is necessary to tweak the css a little.
+
+
+```diff
+.padauk_ttf {
+  font-family: PadaukT, sans-serif;     
+  font-size: 150%;
+-  -moz-font-feature-settings: "wtri=1";
+-  -moz-font-feature-settings: "wtri" 1;
++  font-feature-settings: "wtri=1";
++  font-feature-settings: "wtri" 1;
+}
+```
+
+See [this issue](https://github.com/unfoldingWord/translationCore/issues/6879#issuecomment-624429380) for a detailed explaination.
