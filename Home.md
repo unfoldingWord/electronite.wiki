@@ -74,4 +74,9 @@ Check out this [Electronite playlist](https://www.youtube.com/playlist?list=PLf7
 
 # Testing
 
-Once you have a compiled electronite binary you can test it by loading this page in it https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_fontdemo.
+Once you have a compiled electronite binary you can test it by visiting this page https://scripts.sil.org/cms/scripts/page.php?site_id=projects&item_id=graphite_fontdemo.
+
+* Run electronite
+* Open the developer console in the running electronite instance.
+* execute `window.location="the test url above"`
+* Ensure all the tests pass by visually inspecting the rendered fonts and comparing against the image samples on the site.
