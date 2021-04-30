@@ -18,12 +18,14 @@ If there are larger changes to the graphite API you may need to do some patching
 
 ## Electron
 
+The simplest way to update electron is to pull down the branch from upstream and re-apply the [[Graphite Patch]]. This avoids merge conflicts and an ugly commit history.
+
 Updating electron is pretty straight forward.
 1. Get the version of electron that you want to update to, e.g. `git checkout upstream v12.0.5`.
-2. Create a new branch from the `graphite` branch, e.g. `update-electron`.
-3. Merge the new electron code into your `update-electron` branch and resolve merge conflicts if any exist. At this step you need to make sure that the graphite patch remains intact.
-4. Build and test your `update-electron` branch (see below).
-5. If everything is working properly, merge `update-electron` branch into the `graphite` branch, tag it using the proper naming convention, delete your `update-electron` branch, and create a new release based on your new tag with the compiled binaries attached to it.
+2. Branch from electron `git checkout -b electronite-12.0.5`
+3. Apply the [[Graphite Patch]] `git am add-graphite-to-electron.patch` (you might need to manually apply it if there are conflicting changes from upstream).
+4. Build and test the electronite branch (see below).
+5. If everything is working properly, push the branch and tag the release using the proper naming convention, and create a new release based on your new tag with the compiled binaries attached to it.
 
 
 # Building
