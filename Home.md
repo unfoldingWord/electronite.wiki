@@ -4,7 +4,7 @@ Electronite is a version of Electron that is patched to support rendering [graph
 
 # Updating
 
-When updating the code, I'm creating new branches like `electronite-v12.0.5`. These eventually get pushed up to the server and tagged for the release.
+When updating the code, the standard is to create new branches like `electronite-v12.0.5`. These eventually get pushed up to the server and tagged for the release.
 
 ## Graphite
 
