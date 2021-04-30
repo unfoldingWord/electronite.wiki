@@ -14,12 +14,7 @@ For example, this updates graphite from [1.3.13](https://github.com/silnrsi/grap
 +'graphite_version': '92f59dcc52f73ce747f1cdc831579ed2546884aa',
 ```
 
-If there are larger changes to the graphite API you may need to do some patching in the Electron code.
-The graphite patch code is currently located in three files:
-
-* `./DEPS`
-* `./patches/chromium/.patches`
-* `./patches/chromium/add_graphite.patch`
+If there are larger changes to the graphite API you may need to do some patching in the Electron code see [[Graphite Patch]].
 
 ## Electron
 
