@@ -93,7 +93,6 @@ On the test page mentioned above, the padauk font uses a Mozilla specific css fl
   font-size: 150%;
 -  -moz-font-feature-settings: "wtri=1";
 -  -moz-font-feature-settings: "wtri" 1;
-+  font-feature-settings: "wtri=1";
 +  font-feature-settings: "wtri" 1;
 }
 ```
