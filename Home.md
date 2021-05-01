@@ -53,6 +53,7 @@ Running the scripts without arguments will display the following commands which 
 After running the above commands you will have a zipped file at `./electron-gn/src/out/Release/dist.zip`. You can rename this file and  upload it as an artifact to the proper release on Github. Here's the naming convention:
 
 * `electronite-<version>-win32-x64.zip`
+* `electronite-<version>-win32-ia32.zip`
 * `electronite-<version>-linux-x64.zip`
 * `electronite-<version>-darwin-x64.zip`
 
