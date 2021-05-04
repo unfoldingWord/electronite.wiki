@@ -71,6 +71,18 @@ If you encounter errors while fetching the source code (this includes chromium) 
 This problem has only been seen on some Linux systems.
 It is necessary to disable any active VPNs on the computer in order to successfully download the source code. If you do not, you may get errors about not being able to reach one of the source code servers. If this occurs, delete the affected cached repository if any and try again after turning off your VPN.
 
+#### Select Xcode build tools
+
+If you get an error like the following:
+```
+xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance
+```
+
+You need to select the Xcode application
+```
+sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
+```
+
 ## Help!
 
 Check out this [Electronite playlist](https://www.youtube.com/playlist?list=PLf7IRQ2kP73kmC8y8gLQoHs4I26LzrRrq) on YouTube if you need some help using the scripts.
